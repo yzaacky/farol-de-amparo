@@ -1,0 +1,32 @@
+:root {
+  color-scheme: light;
+  --page-background: #f5f6f7;
+  --surface: #ffffff;
+  --surface-soft: #edf1f5;
+  --surface-blue: #e7eef6;
+  --ink: #1b2532;
+  --ink-muted: #596575;
+  --ink-subtle: #748092;
+  --navy: #10243a;
+  --navy-light: #183b5b;
+  --blue: #2f628e;
+  --blue-pale: #dce8f3;
+  --accent: #c58a53;
+  --emergency: #a33442;
+  --emergency-soft: #fff3f1;
+  --emergency-border: #efc9c4;
+  --line: #dce1e7;
+  --focus-ring: #296ba5;
+  --footer-background: #10243a;
+  --footer-foreground: #f8fafc;
+  --footer-muted: #c3ceda;
+  --font-display: Georgia, 'Times New Roman', serif;
+  --font-body: 'Avenir Next', Avenir, 'Trebuchet MS', sans-serif;
+  --container-max-width: 1200px;
+  --radius-small: 10px;
+  --radius-card: 18px;
+  --radius-large: 26px;
+  --shadow-card: 0 12px 32px rgba(16, 36, 58, 0.07);
+  --shadow-hover: 0 18px 38px rgba(16, 36, 58, 0.12);
+  --transition: 180ms ease;
+}
